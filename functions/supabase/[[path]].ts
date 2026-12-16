@@ -11,6 +11,8 @@ const allowedMethods: Record<string, readonly string[]> = {
   '/auth/v1/logout': ['POST'],
   '/rest/v1/virtura_memberships': ['GET'],
   '/rest/v1/registration_waitlist': ['GET','POST'],
+  '/functions/v1/registration-receipt': ['POST'],
+  '/rest/v1/vj_applications': ['GET','POST'],
   '/rest/v1/beta_access_grants': ['GET'],
 };
 
@@ -41,10 +43,13 @@ export async function onRequest({ request }: { request: Request }): Promise<Resp
       return Response.json({ error: 'invalid_provider' }, { status: 400 });
     }
     const callback = url.searchParams.get('redirect_to');
+    if (url.searchParams.getAll('provider').length !== 1 || !callback || url.searchParams.getAll('redirect_to').length !== 1) {
+      return Response.json({error:'invalid_redirect'}, {status:400});
+    }
     if (callback) {
       try {
         const target = new URL(callback);
-        if (target.origin !== url.origin || target.pathname !== '/auth/callback'
+        if (target.username || target.password || target.origin !== url.origin || target.pathname !== '/auth/callback'
           || target.search || target.hash) throw new Error('bad redirect');
       } catch {
         return Response.json({error: 'invalid_redirect'}, {status: 400});
@@ -71,14 +76,13 @@ export async function onRequest({ request }: { request: Request }): Promise<Resp
         const location = upstream.headers.get('location');
         if (location) {
           const destination = new URL(location);
-          const knownDestinations = [
-            'accounts.google.com',
-            'github.com',
-          ];
-          if (destination.protocol === 'https:' &&
-              knownDestinations.includes(destination.hostname) &&
-              (destination.hostname !== 'github.com' ||
-                destination.pathname.startsWith('/login/oauth/authorize'))) {
+          const provider = url.searchParams.get('provider');
+          const matched = provider === 'google'
+            ? destination.origin === 'https://accounts.google.com' &&
+              ['/o/oauth2/v2/auth','/o/oauth2/auth'].includes(destination.pathname)
+            : provider === 'github' && destination.origin === 'https://github.com' &&
+              destination.pathname === '/login/oauth/authorize';
+          if (matched && !destination.username && !destination.password) {
             return new Response(null, {
               status: upstream.status,
               headers: { Location: destination.toString(), 'Cache-Control': 'no-store' },

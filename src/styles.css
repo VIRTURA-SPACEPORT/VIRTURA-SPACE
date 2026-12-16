@@ -101,3 +101,9 @@ dd { font-size: 13px; margin: 0; }
   .social-actions { flex-direction: column; }
   .social-button { width: 100%; }
 }
+
+.account-links h2 { margin-top:24px }
+.account-links .field-help, .apply-form {font-size:14px;line-height:1.75}
+.apply-form {display:grid;gap:18px}
+.apply-form input,.apply-form textarea {display:block;width:100%;background:transparent;border:1px solid #757572;color:inherit;font:inherit;padding:10px;margin-top:6px}
+.apply-form textarea {min-height:88px}

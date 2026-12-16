@@ -114,7 +114,7 @@ test('OAuth refuses redirects to arbitrary hosts', async (context) => {
     new Response(null, {status: 302, headers: { location: 'https://evil.example/o/oauth2/v2/auth' }}));
   context.mock.method(console, 'error', () => {});
   const response = await onRequest({ request: new Request(
-    'https://example.test/supabase/auth/v1/authorize?provider=google') });
+    'https://example.test/supabase/auth/v1/authorize?provider=google&redirect_to=https%3A%2F%2Fexample.test%2Fauth%2Fcallback') });
   assert.equal(response.status, 503);
   assert.equal(response.headers.has('location'), false);
 });
