@@ -209,6 +209,17 @@ function SignIn() {
 }
 
 function Activity({user}: {user: User}) {
+  const [receiptError, setReceiptError] = useState(false);
+  useEffect(() => {
+    if (!supabase || import.meta.env.VITE_REGISTRATION_RECEIPT_ENABLED !== 'true') return;
+    const age = Date.now() - Date.parse(user.created_at);
+    if (age < 0 || age > 3600000 || !user.email_confirmed_at) return;
+    let active = true;
+    void supabase.functions.invoke('registration-receipt', {body:{}}).then(({error}) => {
+      if (active && error) setReceiptError(true);
+    }).catch(() => { if (active) setReceiptError(true); });
+    return () => { active = false; };
+  }, [user.id, user.created_at, user.email_confirmed_at]);
   const [application, setApplication] = useState('');
   const [message, setMessage] = useState('');
   const [saving, setSaving] = useState(false);
@@ -248,6 +259,7 @@ function Activity({user}: {user: User}) {
   return <section className="account-links" aria-label="通知与活动">
     <h2>我的通知</h2>
     <p className="field-help" role="status">{notice(user.created_at)}</p>
+    {receiptError && <p role="status">注册已完成。邮件回执暂时无法确认。</p>}
     <h2>VJ Driver License</h2>
     {!applicationsEnabled ? <p className="field-help">内测报名独立开放。<a href="https://virtura.space/#license">查看参与流程 ↗</a></p> :
       application === 'empty' ? <form className="apply-form" onSubmit={apply}>

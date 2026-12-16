@@ -11,6 +11,7 @@ const allowedMethods: Record<string, readonly string[]> = {
   '/auth/v1/logout': ['POST'],
   '/rest/v1/virtura_memberships': ['GET'],
   '/rest/v1/registration_waitlist': ['GET','POST'],
+  '/functions/v1/registration-receipt': ['POST'],
   '/rest/v1/vj_applications': ['GET','POST'],
   '/rest/v1/beta_access_grants': ['GET'],
 };
