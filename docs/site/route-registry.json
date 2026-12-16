@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "web/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "VIRTURA — Experience Design & Spatial Media Studio",
+  "path": "index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/index.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/work/system-ersha.html",
+   "web/work/natgeo-crystal.html",
+   "web/work/ufo-circular-series.html",
+   "web/work/ai-gala.html",
+   "web/work/titan.html",
+   "web/work/west-bund-xuanxin.html",
+   "web/work/circular-matrix-screen.html",
+   "coll/index.html",
+   "port/index.html"
+  ],
+  "incoming": 23,
+  "issues": []
+ },
+ {
+  "id": "web/work/ai-gala.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "China AI Gala — Opening Show Visuals — VIRTURA",
+  "path": "work/ai-gala.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/ai-gala.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/index.html",
+   "web/work/system-ersha.html",
+   "web/work/natgeo-crystal.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "web/work/circular-matrix-screen.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "CONTROL CLUB / MISSING SIGNALS — VIRTURA",
+  "path": "work/circular-matrix-screen.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/circular-matrix-screen.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/index.html",
+   "web/work/ufo-circular-series.html",
+   "web/work/titan.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "web/work/natgeo-crystal.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "National Geographic — Crystal Landscape — VIRTURA",
+  "path": "work/natgeo-crystal.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/natgeo-crystal.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/index.html",
+   "web/work/ai-gala.html",
+   "web/work/ufo-circular-series.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "web/work/system-ersha.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "SYSTEM × ERSHA — Spatial Capture — VIRTURA",
+  "path": "work/system-ersha.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/system-ersha.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/index.html",
+   "web/work/west-bund-xuanxin.html",
+   "web/work/ai-gala.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "web/work/titan.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "Mechanical Photosynthesis: TITAN — VIRTURA",
+  "path": "work/titan.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/titan.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/index.html",
+   "web/work/circular-matrix-screen.html",
+   "web/work/west-bund-xuanxin.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "web/work/ufo-circular-series.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "TIMER / DROP FLOW — Circular Screen Series — VIRTURA",
+  "path": "work/ufo-circular-series.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/ufo-circular-series.html",
+  "scope": "首发候选",
+  "targets": [
+   "web/index.html",
+   "web/work/natgeo-crystal.html",
+   "web/work/circular-matrix-screen.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "web/work/west-bund-xuanxin.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "West Bund Xuanxin — >>round-a-clock — VIRTURA",
+  "path": "work/west-bund-xuanxin.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/069e61a3e047dd0335783e4ac9f980096d373237/work/west-bund-xuanxin.html",
+  "scope": "暂缓",
+  "targets": [
+   "web/index.html",
+   "web/work/titan.html",
+   "web/work/system-ersha.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "spa/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SPACE",
+  "title": "VIRTURA ID · 受邀登录",
+  "path": "index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SPACE/blob/886beb649c8ce1da95d07a3ef6dea8eba820c878/index.html",
+  "scope": "受邀预览",
+  "targets": [],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "coll/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "VIRTURA Collective — 项目建设中",
+  "path": "index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 9,
+  "issues": []
+ },
+ {
+  "id": "coll/merch/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "VIRTURA Custom Merch",
+  "path": "merch/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/merch/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "coll/index.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "coll/people.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "People / VIRTURA Collective",
+  "path": "people.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/people.html",
+  "scope": "独立子站",
+  "targets": [
+   "coll/index.html",
+   "coll/works.html",
+   "news/index.html",
+   "web/index.html",
+   "news/media-kit/control-uptime-protocol.html",
+   "news/media-kit/desire-machining-center.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "coll/programs.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "Programs / VIRTURA Collective",
+  "path": "programs.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/programs.html",
+  "scope": "独立子站",
+  "targets": [
+   "coll/index.html",
+   "coll/works.html",
+   "coll/people.html",
+   "news/index.html",
+   "web/index.html",
+   "news/projects.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/activities.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "活动与公开节奏 | VIRTURA Collective",
+  "path": "prototype/activities.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/activities.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 11,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/collaboration-brief.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "合作简报模板 | VIRTURA Collective",
+  "path": "prototype/collaboration-brief.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/collaboration-brief.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 1,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/collaboration.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "合作路径 | VIRTURA Collective",
+  "path": "prototype/collaboration.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/collaboration.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration-brief.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 11,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "VIRTURA Collective | 团队公共前台",
+  "path": "prototype/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/index.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html",
+   "coll/prototype/works/control-uptime-protocol.html",
+   "coll/prototype/works/desire-machining-center.html"
+  ],
+  "incoming": 12,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/network.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "成员网络 | VIRTURA Collective",
+  "path": "prototype/network.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/network.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/desire-machining-center.html",
+   "coll/prototype/works/control-uptime-protocol.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 10,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/research.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "研究主线 | VIRTURA Collective",
+  "path": "prototype/research.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/research.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 10,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/scene-archive.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "VIRTURA Collective | 场景档案库",
+  "path": "prototype/scene-archive.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/scene-archive.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/activities.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/index.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 11,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/visionpro-content-system.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "VisionPro Local Content System | VIRTURA Collective",
+  "path": "prototype/visionpro-content-system.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/visionpro-content-system.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html"
+  ],
+  "incoming": 0,
+  "issues": [
+   "./spatial-case-system.html"
+  ]
+ },
+ {
+  "id": "coll/prototype/works/control-uptime-protocol.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "CONTROL: The Uptime Protocol | VIRTURA Collective",
+  "path": "prototype/works/control-uptime-protocol.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/works/control-uptime-protocol.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/desire-machining-center.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/works/desire-machining-center.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "Desire Machining Center | VIRTURA Collective",
+  "path": "prototype/works/desire-machining-center.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/works/desire-machining-center.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/control-uptime-protocol.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/works/drop-flow.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "Drop Flow | 滴流系列 | VIRTURA Collective",
+  "path": "prototype/works/drop-flow.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/works/drop-flow.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/timer.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 9,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/works/observation-and-symbiosis.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "Observation and Symbiosis | 观察与共生 | VIRTURA Collective",
+  "path": "prototype/works/observation-and-symbiosis.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/works/observation-and-symbiosis.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/timer.html"
+  ],
+  "incoming": 9,
+  "issues": []
+ },
+ {
+  "id": "coll/prototype/works/timer.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "TIMER | 控时者 | VIRTURA Collective",
+  "path": "prototype/works/timer.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/prototype/works/timer.html",
+  "scope": "内部保留",
+  "targets": [
+   "coll/prototype/index.html",
+   "coll/prototype/scene-archive.html",
+   "coll/prototype/activities.html",
+   "coll/prototype/network.html",
+   "coll/prototype/research.html",
+   "coll/prototype/collaboration.html",
+   "coll/prototype/works/drop-flow.html",
+   "coll/prototype/works/observation-and-symbiosis.html"
+  ],
+  "incoming": 9,
+  "issues": []
+ },
+ {
+  "id": "coll/works.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Collective",
+  "title": "Works / VIRTURA Collective",
+  "path": "works.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Collective/blob/984eea1c59a493866487fde71ca9de5dc3839708/works.html",
+  "scope": "独立子站",
+  "targets": [
+   "coll/index.html",
+   "coll/people.html",
+   "news/index.html",
+   "port/index.html",
+   "news/media-kit/drop-flow.html",
+   "news/media-kit/timer.html",
+   "news/media-kit/observation-and-symbiosis.html",
+   "news/media-kit/control-uptime-protocol.html",
+   "news/media-kit/desire-machining-center.html"
+  ],
+  "incoming": 2,
+  "issues": []
+ },
+ {
+  "id": "port/alpha.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA 空间港 | VIRTURA Spaceport",
+  "path": "alpha.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/alpha.html",
+  "scope": "内部保留",
+  "targets": [
+   "port/index.html",
+   "port/stations/index.html",
+   "port/stations/teahouse-forest-pavilion/index.html",
+   "port/stations/balloon-live-space/index.html",
+   "port/stations/mova/index.html",
+   "port/stations/research-laboratory/index.html",
+   "port/knowledge-network/index.html",
+   "port/stations/teahouse-forest-pavilion/ten-minute-tea/index.html",
+   "port/stations/balloon-live-space/weekly-program/index.html",
+   "port/stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html",
+   "port/stations/research-laboratory/weekly-brief/index.html",
+   "port/knowledge-network/level-zero/index.html",
+   "port/stations/mova/exhibitions/index.html",
+   "port/stations/balloon-live-space/replay-archive/index.html",
+   "port/stations/teahouse-forest-pavilion/ambient-archive/index.html",
+   "coll/index.html",
+   "news/index.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "port/arrival-terminal-v0.1.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA A00 — Arrival Terminal v0.1",
+  "path": "arrival-terminal-v0.1.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/arrival-terminal-v0.1.html",
+  "scope": "独立子站",
+  "targets": [],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "port/darkspace.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA 空间港 | VIRTURA Spaceport",
+  "path": "darkspace.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/darkspace.html",
+  "scope": "内部保留",
+  "targets": [
+   "port/index.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "port/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA SpacePort — 项目建设中",
+  "path": "index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "web/index.html",
+   "coll/index.html"
+  ],
+  "incoming": 33,
+  "issues": []
+ },
+ {
+  "id": "port/knowledge-network/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Knowledge Network | VIRTURA Spaceport",
+  "path": "knowledge-network/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/knowledge-network/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/knowledge-network/level-zero/index.html",
+   "port/knowledge-network/learning-paths/index.html"
+  ],
+  "incoming": 4,
+  "issues": [
+   "../#current",
+   "../#ports",
+   "../#archives",
+   "../#network",
+   "../#about"
+  ]
+ },
+ {
+  "id": "port/knowledge-network/learning-paths/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Knowledge Network 学习路径 | VIRTURA Spaceport",
+  "path": "knowledge-network/learning-paths/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/knowledge-network/learning-paths/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/knowledge-network/index.html",
+   "port/knowledge-network/level-zero/index.html"
+  ],
+  "incoming": 2,
+  "issues": [
+   "../../#current",
+   "../../#ports",
+   "../../#archives",
+   "../../#network",
+   "../../#about"
+  ]
+ },
+ {
+  "id": "port/knowledge-network/level-zero/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Knowledge Network 0 级入口 | VIRTURA Spaceport",
+  "path": "knowledge-network/level-zero/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/knowledge-network/level-zero/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/knowledge-network/index.html",
+   "port/knowledge-network/learning-paths/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../#current",
+   "../../#ports",
+   "../../#archives",
+   "../../#network",
+   "../../#about"
+  ]
+ },
+ {
+  "id": "port/spaceport.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA SpacePort — Tools, Research & Archives",
+  "path": "spaceport.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/spaceport.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html",
+   "port/stations/mova/index.html",
+   "port/stations/balloon-live-space/index.html",
+   "coll/index.html"
+  ],
+  "incoming": 0,
+  "issues": [
+   "./stations/research-laboratory/web-first-intellectual-equipment-roadmap/",
+   "./knowledge-network/audio-visual/",
+   "./knowledge-network/spatial-computing/",
+   "./knowledge-network/3d-reconstruction/",
+   "./organization/works/"
+  ]
+ },
+ {
+  "id": "port/stations/balloon-live-space/balloon-live-space-beta/infrastructure/live-system-trainer/live-system-trainer-v2.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "Live System Trainer · Chataigne / Arena / Blender / Unity",
+  "path": "stations/balloon-live-space/balloon-live-space-beta/infrastructure/live-system-trainer/live-system-trainer-v2.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/balloon-live-space/balloon-live-space-beta/infrastructure/live-system-trainer/live-system-trainer-v2.html",
+  "scope": "内部保留",
+  "targets": [],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "port/stations/balloon-live-space/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "太空气球 | VIRTURA Spaceport",
+  "path": "stations/balloon-live-space/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/balloon-live-space/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/balloon-live-space/weekly-program/index.html",
+   "port/stations/balloon-live-space/replay-archive/index.html",
+   "port/stations/research-laboratory/index.html"
+  ],
+  "incoming": 5,
+  "issues": [
+   "../../#current",
+   "../../#ports",
+   "../../#archives",
+   "../../#network",
+   "../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/balloon-live-space/replay-archive/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "太空气球回放档案 | VIRTURA Spaceport",
+  "path": "stations/balloon-live-space/replay-archive/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/balloon-live-space/replay-archive/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/balloon-live-space/index.html",
+   "port/stations/balloon-live-space/weekly-program/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/balloon-live-space/weekly-program/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "太空气球本周节目 | VIRTURA Spaceport",
+  "path": "stations/balloon-live-space/weekly-program/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/balloon-live-space/weekly-program/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/balloon-live-space/index.html",
+   "port/stations/balloon-live-space/replay-archive/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/digital-library-stage/session-01-library-and-stage-2026-04/share/digital-library-digital-stage-share-2026-04-10.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "Digital Library / Digital Stage 公开说明 01 会后整理版",
+  "path": "stations/digital-library-stage/session-01-library-and-stage-2026-04/share/digital-library-digital-stage-share-2026-04-10.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/digital-library-stage/session-01-library-and-stage-2026-04/share/digital-library-digital-stage-share-2026-04-10.html",
+  "scope": "独立子站",
+  "targets": [],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "port/stations/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "站点 | VIRTURA Spaceport",
+  "path": "stations/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/mova/index.html",
+   "port/stations/balloon-live-space/index.html",
+   "port/stations/teahouse-forest-pavilion/index.html",
+   "port/stations/research-laboratory/index.html",
+   "port/knowledge-network/index.html"
+  ],
+  "incoming": 1,
+  "issues": [
+   "../#current",
+   "../#ports",
+   "../#archives",
+   "../#network",
+   "../#about",
+   "../#current-services"
+  ]
+ },
+ {
+  "id": "port/stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "Drop Flow 观看室 | MOVA | VIRTURA Spaceport",
+  "path": "stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/mova/exhibitions/index.html",
+   "port/stations/mova/index.html"
+  ],
+  "incoming": 4,
+  "issues": [
+   "../../../../#current",
+   "../../../../#ports",
+   "../../../../#archives",
+   "../../../../#network",
+   "../../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/mova/exhibitions/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "MOVA 展映索引 | VIRTURA Spaceport",
+  "path": "stations/mova/exhibitions/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/mova/exhibitions/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/mova/index.html",
+   "port/stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/mova/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "MOVA｜Museum of Virtual Arts | VIRTURA Spaceport",
+  "path": "stations/mova/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/mova/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/mova/exhibitions/drop-flow-viewing-room-2026-04/index.html",
+   "port/stations/mova/exhibitions/index.html"
+  ],
+  "incoming": 5,
+  "issues": [
+   "../../#current",
+   "../../#ports",
+   "../../#archives",
+   "../../#network",
+   "../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/research-laboratory/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Research Lab | VIRTURA Spaceport",
+  "path": "stations/research-laboratory/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/research-laboratory/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/research-laboratory/weekly-brief/index.html",
+   "port/stations/research-laboratory/method-pack/index.html"
+  ],
+  "incoming": 5,
+  "issues": [
+   "../../#current",
+   "../../#ports",
+   "../../#archives",
+   "../../#network",
+   "../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/research-laboratory/method-pack/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Research Lab 方法包 | VIRTURA Spaceport",
+  "path": "stations/research-laboratory/method-pack/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/research-laboratory/method-pack/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/research-laboratory/index.html",
+   "port/stations/research-laboratory/weekly-brief/index.html"
+  ],
+  "incoming": 2,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/research-laboratory/weekly-brief/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Research Lab 本周研究简报 | VIRTURA Spaceport",
+  "path": "stations/research-laboratory/weekly-brief/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/research-laboratory/weekly-brief/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/research-laboratory/index.html",
+   "port/stations/research-laboratory/method-pack/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/teahouse-forest-pavilion/ambient-archive/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "林中茶屋环境档案 | VIRTURA Spaceport",
+  "path": "stations/teahouse-forest-pavilion/ambient-archive/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/teahouse-forest-pavilion/ambient-archive/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/teahouse-forest-pavilion/index.html",
+   "port/stations/teahouse-forest-pavilion/ten-minute-tea/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/teahouse-forest-pavilion/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "林中茶屋 | VIRTURA Spaceport",
+  "path": "stations/teahouse-forest-pavilion/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/teahouse-forest-pavilion/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/teahouse-forest-pavilion/ten-minute-tea/index.html",
+   "port/stations/teahouse-forest-pavilion/ambient-archive/index.html"
+  ],
+  "incoming": 4,
+  "issues": [
+   "../../#current",
+   "../../#ports",
+   "../../#archives",
+   "../../#network",
+   "../../#about"
+  ]
+ },
+ {
+  "id": "port/stations/teahouse-forest-pavilion/ten-minute-tea/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "林中茶屋 10 分钟茶会 | VIRTURA Spaceport",
+  "path": "stations/teahouse-forest-pavilion/ten-minute-tea/index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/stations/teahouse-forest-pavilion/ten-minute-tea/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "port/index.html",
+   "port/stations/teahouse-forest-pavilion/index.html",
+   "port/stations/teahouse-forest-pavilion/ambient-archive/index.html"
+  ],
+  "incoming": 3,
+  "issues": [
+   "../../../#current",
+   "../../../#ports",
+   "../../../#archives",
+   "../../../#network",
+   "../../../#about"
+  ]
+ },
+ {
+  "id": "port/world-bible-v1.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-SpacePort",
+  "title": "VIRTURA Spaceport — World Bible v1 Demo",
+  "path": "world-bible-v1.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/4fdce886e53413e1545297ef584cbe937b7f2201/world-bible-v1.html",
+  "scope": "独立子站",
+  "targets": [],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "news/index.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "VIRTURA Newsroom",
+  "path": "index.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/index.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html",
+   "news/media-kit/drop-flow.html",
+   "news/media-kit/timer.html",
+   "news/media-kit/observation-and-symbiosis.html",
+   "news/media-kit/control-uptime-protocol.html",
+   "news/media-kit/desire-machining-center.html"
+  ],
+  "incoming": 12,
+  "issues": []
+ },
+ {
+  "id": "news/media-kit/control-uptime-protocol.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "CONTROL: The Uptime Protocol Media Kit / VIRTURA Newsroom",
+  "path": "media-kit/control-uptime-protocol.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit/control-uptime-protocol.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 5,
+  "issues": [
+   "//virtura.space/works.html#control-uptime-protocol"
+  ]
+ },
+ {
+  "id": "news/media-kit/desire-machining-center.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "Desire Machining Center Media Kit / VIRTURA Newsroom",
+  "path": "media-kit/desire-machining-center.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit/desire-machining-center.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 5,
+  "issues": [
+   "//virtura.space/works.html#desire-machining-center"
+  ]
+ },
+ {
+  "id": "news/media-kit/drop-flow.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "Drop Flow Media Kit / VIRTURA Newsroom",
+  "path": "media-kit/drop-flow.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit/drop-flow.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 4,
+  "issues": [
+   "//virtura.space/works.html#drop-flow"
+  ]
+ },
+ {
+  "id": "news/media-kit/observation-and-symbiosis.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "Observation and Symbiosis Media Kit / VIRTURA Newsroom",
+  "path": "media-kit/observation-and-symbiosis.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit/observation-and-symbiosis.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 4,
+  "issues": [
+   "//virtura.space/works.html#observation-and-symbiosis"
+  ]
+ },
+ {
+  "id": "news/media-kit/timer.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "TIMER Media Kit / VIRTURA Newsroom",
+  "path": "media-kit/timer.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit/timer.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 4,
+  "issues": [
+   "//virtura.space/works.html#timer"
+  ]
+ },
+ {
+  "id": "news/media-kit/virtura-collective.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "VIRTURA Collective Media Kit / VIRTURA Newsroom",
+  "path": "media-kit/virtura-collective.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit/virtura-collective.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html"
+  ],
+  "incoming": 1,
+  "issues": []
+ },
+ {
+  "id": "news/media-kit.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "Media Kit / VIRTURA Newsroom",
+  "path": "media-kit.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/media-kit.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/projects.html",
+   "web/index.html",
+   "port/index.html",
+   "news/media-kit/virtura-collective.html",
+   "news/media-kit/drop-flow.html",
+   "news/media-kit/timer.html",
+   "news/media-kit/observation-and-symbiosis.html",
+   "news/media-kit/control-uptime-protocol.html",
+   "news/media-kit/desire-machining-center.html"
+  ],
+  "incoming": 8,
+  "issues": []
+ },
+ {
+  "id": "news/projects.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Newsroom",
+  "title": "Projects / VIRTURA Newsroom",
+  "path": "projects.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Newsroom/blob/85dbec5c0c2118ef15e90dec9647787676dfdce5/projects.html",
+  "scope": "独立子站",
+  "targets": [
+   "news/index.html",
+   "news/media-kit.html",
+   "web/index.html",
+   "port/index.html",
+   "news/media-kit/drop-flow.html",
+   "news/media-kit/timer.html",
+   "news/media-kit/observation-and-symbiosis.html",
+   "news/media-kit/control-uptime-protocol.html",
+   "news/media-kit/desire-machining-center.html"
+  ],
+  "incoming": 9,
+  "issues": []
+ },
+ {
+  "id": "ew/apps/catalog.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "Spaces Atlas / VIRTURA",
+  "path": "apps/catalog.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/apps/catalog.html",
+  "scope": "内部保留",
+  "targets": [
+   "ew/apps/index.html"
+  ],
+  "incoming": 2,
+  "issues": []
+ },
+ {
+  "id": "ew/apps/index.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "Spaces / VIRTURA",
+  "path": "apps/index.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/apps/index.html",
+  "scope": "内部保留",
+  "targets": [
+   "ew/index.html",
+   "ew/apps/store.html",
+   "ew/apps/my-space.html",
+   "ew/apps/catalog.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/apps/my-space.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "My Space / VIRTURA",
+  "path": "apps/my-space.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/apps/my-space.html",
+  "scope": "内部保留",
+  "targets": [
+   "ew/apps/store.html"
+  ],
+  "incoming": 2,
+  "issues": []
+ },
+ {
+  "id": "ew/apps/store.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "Spaces Store / VIRTURA",
+  "path": "apps/store.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/apps/store.html",
+  "scope": "内部保留",
+  "targets": [
+   "ew/index.html",
+   "ew/apps/index.html",
+   "ew/apps/my-space.html",
+   "ew/apps/catalog.html"
+  ],
+  "incoming": 2,
+  "issues": []
+ },
+ {
+  "id": "ew/design/space-v05-preview.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "VIRTURA / SPACE — VI v05 Concept Preview",
+  "path": "design/space-v05-preview.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/design/space-v05-preview.html",
+  "scope": "内部保留",
+  "targets": [
+   "ew/index.html",
+   "port/index.html",
+   "coll/people.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "ew/index.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "VIRTURA — Experience Design & Spatial Media Studio",
+  "path": "index.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/index.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/apps/index.html",
+   "ew/work/system-ersha.html",
+   "ew/work/natgeo-crystal.html",
+   "ew/work/ufo-circular-series.html",
+   "ew/work/ai-gala.html",
+   "ew/work/titan.html",
+   "ew/work/west-bund-xuanxin.html",
+   "ew/work/circular-matrix-screen.html",
+   "coll/index.html",
+   "port/index.html"
+  ],
+  "incoming": 10,
+  "issues": []
+ },
+ {
+  "id": "ew/maintenance/index.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "网站维护中 — VIRTURA",
+  "path": "maintenance/index.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/maintenance/index.html",
+  "scope": "维护页",
+  "targets": [],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "ew/work/ai-gala.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "China AI Gala — Opening Show Visuals — VIRTURA",
+  "path": "work/ai-gala.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/ai-gala.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/index.html",
+   "ew/work/system-ersha.html",
+   "ew/work/natgeo-crystal.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/work/circular-matrix-screen.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "CONTROL CLUB / MISSING SIGNALS — VIRTURA",
+  "path": "work/circular-matrix-screen.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/circular-matrix-screen.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/index.html",
+   "ew/work/ufo-circular-series.html",
+   "ew/work/titan.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/work/natgeo-crystal.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "National Geographic — Crystal Landscape — VIRTURA",
+  "path": "work/natgeo-crystal.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/natgeo-crystal.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/index.html",
+   "ew/work/ai-gala.html",
+   "ew/work/ufo-circular-series.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/work/system-ersha.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "SYSTEM × ERSHA — Spatial Capture — VIRTURA",
+  "path": "work/system-ersha.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/system-ersha.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/index.html",
+   "ew/work/west-bund-xuanxin.html",
+   "ew/work/ai-gala.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/work/titan.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "Mechanical Photosynthesis: TITAN — VIRTURA",
+  "path": "work/titan.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/titan.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/index.html",
+   "ew/work/circular-matrix-screen.html",
+   "ew/work/west-bund-xuanxin.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/work/ufo-circular-series.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "TIMER / DROP FLOW — Circular Screen Series — VIRTURA",
+  "path": "work/ufo-circular-series.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/ufo-circular-series.html",
+  "scope": "首发候选",
+  "targets": [
+   "ew/index.html",
+   "ew/work/natgeo-crystal.html",
+   "ew/work/circular-matrix-screen.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "ew/work/west-bund-xuanxin.html",
+  "repo": "ewanqian/VIRTURA-Website",
+  "title": "West Bund Xuanxin — >>round-a-clock — VIRTURA",
+  "path": "work/west-bund-xuanxin.html",
+  "source": "https://github.com/ewanqian/VIRTURA-Website/blob/8fe3d484674c015cc330eee6b475e7961d6e976b/work/west-bund-xuanxin.html",
+  "scope": "暂缓",
+  "targets": [
+   "ew/index.html",
+   "ew/work/titan.html",
+   "ew/work/system-ersha.html"
+  ],
+  "incoming": 3,
+  "issues": []
+ },
+ {
+  "id": "add/work/automotive-launch.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "Automotive Launch — VIRTURA",
+  "path": "work/automotive-launch.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/codex/lin-xuanzu-profile-projects/work/automotive-launch.html",
+  "scope": "待审匿名稿",
+  "targets": [
+   "web/index.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "add/work/interactive-media-wall.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "Interactive Media Wall — VIRTURA",
+  "path": "work/interactive-media-wall.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/codex/lin-xuanzu-profile-projects/work/interactive-media-wall.html",
+  "scope": "待审匿名稿",
+  "targets": [
+   "web/index.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ },
+ {
+  "id": "add/work/public-light-installation.html",
+  "repo": "VIRTURA-SPACEPORT/VIRTURA-Website",
+  "title": "Public Light Installation — VIRTURA",
+  "path": "work/public-light-installation.html",
+  "source": "https://github.com/VIRTURA-SPACEPORT/VIRTURA-Website/blob/codex/lin-xuanzu-profile-projects/work/public-light-installation.html",
+  "scope": "待审匿名稿",
+  "targets": [
+   "web/index.html"
+  ],
+  "incoming": 0,
+  "issues": []
+ }
+]

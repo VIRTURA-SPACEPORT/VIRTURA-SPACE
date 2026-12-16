@@ -1,6 +1,6 @@
 # VIRTURA Space
 
-VIRTURA Space 团队平台。当前版本提供受邀邮箱验证码登录、个人面板和数据库访问授权。
+2026-12-16 候选版。邮箱注册和登录合并，不需要邀请。注册确认在已验证的个人面板显示。成员权限、VJ 报名和登录彼此独立。当前预览站可能仍为旧版本。部署和开关见 [公开注册](docs/OPEN-REGISTRATION.md)，站点清单见 [HTML 路由登记](docs/site/route-registry.json)。
 
 预览入口为 https://virtura-space-preview.pages.dev/sign-in。
 
@@ -25,7 +25,7 @@ npm run preview
 
 ## 登录与授权
 
-- `/sign-in` 发送六位邮箱验证码，使用 `shouldCreateUser: false`。
+- `/sign-in` 发送六位邮箱验证码，使用 `shouldCreateUser: true`，首次验证后可使用个人面板。
 - `/id` 验证登录会话并读取本人有效成员记录。
 - `/auth/callback` 处理 PKCE 回调或邮件 token hash。
 - 成员角色保存在 `public.virtura_memberships`。浏览器可读取本人有效记录，授权写入由后台管理员执行。
@@ -44,11 +44,11 @@ on conflict (user_id) do update set status = 'active';
 数据库迁移位于 `supabase/migrations/`。`supabase/tests/virtura_memberships.sql` 在回滚事务中验证成员隔离、禁止提权、撤销权限和游客访问限制。
 
 
-## 产品进度与后续规划（2026-11-19）
+## 旧版本决策与资料快照（2026-11-19）
 
 - [Web 平台进度快照](docs/WEB-PLATFORM-PROGRESS-2026-11-19.md)：当前实现状态、公众/个人/协作层和下一阶段的真实任务。
 - [Applications / Places / Academy / Events 注册表](docs/APP-SERIES-REGISTRY-2026-11-19.md)：SceneForge、Stage Replica、VJ Battle、MOVA 等现有资产与未实现功能的区别。
-- [Google / GitHub 注册与 VIRTURA ID 关联](docs/AUTH-GOOGLE-GITHUB-IMPLEMENTATION-2026-11-19.md)：产品决策为**社交账号可创建身份，但默认进入候补**；未批准者不得访问受限实验或内部项目。当前 OAuth 仍未配置和开放，详见 [#7](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SPACE/issues/7)。
+- [Google / GitHub 注册与 VIRTURA ID 关联](docs/AUTH-GOOGLE-GITHUB-IMPLEMENTATION-2026-11-19.md)：当时的候补方案已被公开注册方案取代；未批准者不得访问受限实验或内部项目。当前 OAuth 仍未配置和开放，详见 [#7](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SPACE/issues/7)。
 - [VJ Battle / Pass / SceneForge 融合赛事策划（草稿 PR #2）](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SPACE/pull/2)：赛事与数字空间服务的独立概念方案，未合并发布。
 
 请区分“已在预览站提供”“已验证”“候选方案”和“等待开发”。不要在登录页面显示不可用的 Google/GitHub 按钮，除非 Provider 配置、OAuth 回调、身份候补/RLS 与浏览器端到端测试全部通过。
